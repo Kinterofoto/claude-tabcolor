@@ -1,0 +1,36 @@
+{
+  "name": "claude-tabcolor",
+  "version": "1.0.1",
+  "description": "Sync your iTerm2 tab color with a /tabcolor slash command in Claude Code",
+  "bin": {
+    "claude-tabcolor": "bin/install.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kinterofoto/claude-tabcolor.git"
+  },
+  "homepage": "https://github.com/Kinterofoto/claude-tabcolor#readme",
+  "bugs": {
+    "url": "https://github.com/Kinterofoto/claude-tabcolor/issues"
+  },
+  "type": "commonjs",
+  "files": [
+    "bin/",
+    "assets/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "iterm",
+    "iterm2",
+    "tab-color",
+    "slash-command",
+    "terminal"
+  ],
+  "author": "kinterofoto",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
